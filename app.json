@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "SignalDeck",
+    "slug": "signaldeck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0E1116",
+    "splash": { "backgroundColor": "#0E1116" },
+    "ios": { "supportsTablet": false },
+    "android": { "package": "com.sjhedge.signaldeck" }
+  }
+}

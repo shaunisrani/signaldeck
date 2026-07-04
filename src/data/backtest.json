@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "model": "XGBoost ensemble v4",
+    "window": "2024-01-02 to 2026-01-30",
+    "bars": "15-minute",
+    "folds": 5,
+    "benchmark": "SPY buy-and-hold",
+    "generated": "2026-07-01T00:00:00Z"
+  },
+  "summary": {
+    "sign_accuracy": 0.503,
+    "excess_return_vs_spy": -0.041,
+    "trades_taken": 38,
+    "trades_blocked_by_filters": 214,
+    "max_drawdown": -0.062
+  },
+  "folds": [
+    { "fold": 1, "sign_accuracy": 0.512, "strategy_return": 0.021, "spy_return": 0.048, "excess": -0.027, "trades": 11 },
+    { "fold": 2, "sign_accuracy": 0.497, "strategy_return": -0.008, "spy_return": 0.031, "excess": -0.039, "trades": 6 },
+    { "fold": 3, "sign_accuracy": 0.505, "strategy_return": 0.014, "spy_return": 0.052, "excess": -0.038, "trades": 9 },
+    { "fold": 4, "sign_accuracy": 0.491, "strategy_return": 0.0, "spy_return": 0.044, "excess": -0.044, "trades": 0 },
+    { "fold": 5, "sign_accuracy": 0.509, "strategy_return": 0.019, "spy_return": 0.076, "excess": -0.057, "trades": 12 }
+  ],
+  "equity_curve": {
+    "labels": ["Jan 24","Mar 24","May 24","Jul 24","Sep 24","Nov 24","Jan 25","Mar 25","May 25","Jul 25","Sep 25","Nov 25","Jan 26"],
+    "strategy": [100, 100.8, 101.5, 100.9, 102.2, 102.8, 103.1, 102.4, 103.6, 104.1, 104.4, 104.0, 104.6],
+    "spy":      [100, 102.1, 104.6, 103.8, 107.2, 110.5, 112.0, 110.3, 114.8, 117.9, 119.4, 118.2, 121.7]
+  },
+  "signals": [
+    { "ticker": "NVDA", "time": "2026-01-29T14:30:00Z", "direction": "long",  "predicted_move": 0.0042, "confidence": 0.61, "taken": true },
+    { "ticker": "AAPL", "time": "2026-01-29T13:15:00Z", "direction": "short", "predicted_move": -0.0018, "confidence": 0.53, "taken": false, "blocked_by": "spread floor" },
+    { "ticker": "MSFT", "time": "2026-01-28T19:45:00Z", "direction": "long",  "predicted_move": 0.0031, "confidence": 0.58, "taken": true },
+    { "ticker": "AMZN", "time": "2026-01-28T15:00:00Z", "direction": "long",  "predicted_move": 0.0012, "confidence": 0.51, "taken": false, "blocked_by": "sign accuracy gate" },
+    { "ticker": "TSLA", "time": "2026-01-27T18:30:00Z", "direction": "short", "predicted_move": -0.0055, "confidence": 0.64, "taken": true },
+    { "ticker": "GOOG", "time": "2026-01-27T14:45:00Z", "direction": "long",  "predicted_move": 0.0009, "confidence": 0.50, "taken": false, "blocked_by": "spread floor" },
+    { "ticker": "META", "time": "2026-01-26T16:15:00Z", "direction": "long",  "predicted_move": 0.0027, "confidence": 0.57, "taken": true }
+  ]
+}
