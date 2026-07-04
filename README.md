@@ -54,11 +54,3 @@ Adapt `load_results()` to your bot's persistence format. The app
 renders whatever the JSON contains — no code changes needed for new
 backtests.
 
-## Resume / interview notes
-
-- "Built a React Native companion app for my ML trading system that
-  visualizes walk-forward cross-validation results and signal-filter
-  decisions."
-- Talking points: why excess-return-vs-SPY is the right metric, how
-  the app surfaced the stacked-filter bug, why the charts are custom
-  SVG (control over the y-scale sharing between series).
